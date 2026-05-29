@@ -1,0 +1,14 @@
+.gif1 {
+    width: 100%;
+    height: auto;
+    top: 150px;
+    position: relative;
+}
+
+.gif2 {
+    width: 100%;
+    height: auto;
+    top: 150px;
+    position: relative;
+    left: 150px;
+}
